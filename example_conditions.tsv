@@ -1,0 +1,7 @@
+condition_name	bam_samples	group	contrast
+13h_0h_control	D43,D19,D67,D91	13h_0h	control
+13h_0h_treatment	D68,D92	13h_0h	treatment
+13h_2h_control	D57,D33,D09,D81	13h_2h	control
+13h_2h_treatment	D58,D82	13h_2h	treatment
+13h_24h_control	D59,D35,D11	13h_24h	control
+13h_24h_treatment	D60,D12	13h_24h	treatment

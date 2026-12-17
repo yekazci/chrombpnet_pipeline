@@ -3,6 +3,9 @@ Created: 2026-07-03
 
 This contains the bunina lab implementation of chrombpnet pipeline.
 
+It provides an organized and easy-to-use implementation of the pipeline in Slurm-managed HPU 
+to train chrombpnet models and identify Tf motifs contributing to accessibility predictions 
+
 ref:
 
 @article {Pampari2024.12.25.630221,
